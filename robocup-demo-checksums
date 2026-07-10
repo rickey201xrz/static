@@ -41,7 +41,7 @@ e7c7d738734d01cee2900cac3fbac8e061091d965d16e9130dae8502d8a8ac8d  11258  src/bra
 d91e880073ba9ff6b0b7ca2a584d1a076855a8d863c9a6cb9249b4f58ecc3e42  860  src/brain/include/SPLCoachMessage.h
 7e890c36854b5a968ffa309a5f50d67a6a223a371ad32db05544bafdbb3157fa  14412  src/brain/include/brain.h
 778cd47fc8ee4b3c77532cac5b4c7100ba033cd45ec4e551e9638875d62bf15a  2561  src/brain/include/brain_communication.h
-8e66734f0fa27c19550ce7a78ecc413b31e493461aeb409ca5aec50c259fceb8  7432  src/brain/include/brain_config.h
+572d3be95469e32031130fc34ab84ea9b8c087f86447ad1c65154d40939c96e2  7599  src/brain/include/brain_config.h
 bc4171fde22e731a1e3bc588f6108ce813bc0e8c642ae00be1cf5614f5e386c6  9719  src/brain/include/brain_data.h
 cb5cfb74cb8070bf4898f7c44179fa04b9d024dded6b2297091ccb19c22b3657  1968  src/brain/include/brain_log.h
 a987106f24962f7a876059f6170fc0e96d576e44102907e8e333adef41982c8b  30063  src/brain/include/brain_tree.h
@@ -58,12 +58,12 @@ d1de33718bd7c9e9c0dc965bb53de4a027a1b9c2d24a3576b2b03ecfd15a35d9  10735  src/bra
 aef831098de177e295ae7622d6f717400225aa620c361c447e0deff021dabb27  4875  src/brain/launch/launch.py
 880fbb0c41d8e77ed38216fdb0f39743651f876c48322257b72929ecb1b65e75  307  src/brain/msg/Kick.msg
 0c455ac5ba3ba1d2b37104a90ecfee1ffef16ff7fbfdeb2316831c9c5dfdf84d  1218  src/brain/package.xml
-5a3324ecad747e7f2b7cd62c063d16560312e8bb655b936ab513b1eff6288000  127200  src/brain/src/brain.cpp
+c3eb89c9bf9e732da72b7c05a7ea81b088c19ad03bc0ebd8ebfbf3818ef00682  127372  src/brain/src/brain.cpp
 3484d0a1faaab02521c28f25e21603b1d3f589307992ba512067ada3b2fc0440  21221  src/brain/src/brain_communication.cpp
 51ec8cb823337d42932be78b07faa12940d48011e0fe061349bd3796b7050a9f  12578  src/brain/src/brain_config.cpp
 a7b2a3c1a82ba480b2ce6a6e471f761ea55a5a054bd71eba0c5ffc48275da15f  2178  src/brain/src/brain_data.cpp
 5dcf4e9fe03811404b720683de5255d26955ba998bee21d80a701927d706a227  8479  src/brain/src/brain_log.cpp
-dc7b7eae5cd308ea0e7c67abdb695cffca7c8d1aa33e5abeb80d735422818285  143522  src/brain/src/brain_tree.cpp
+091fe227e3dad52795a6afcc97ab276b992664809d3c7f9d41af7ffd073499f9  144180  src/brain/src/brain_tree.cpp
 cbc9cd2e2f9610a3f7faa12ce290649125296ce0249d64c858bb968e14a212f7  12724  src/brain/src/locator.cpp
 79e304e711df6ea4439e381de4a44dbdfc297a36f67d7676a3a333b24f7d7a6c  2127  src/brain/src/main.cpp
 fdb4edc91171eeaa161a7cb80861e043fe08c1e6aa4acc2f69f152bbfc83a7ef  31332  src/brain/src/robot_client.cpp
